@@ -1,6 +1,6 @@
 window.DOPZY_DOWNLOADS = {
-  windows: 'https://drive.google.com/file/d/1L3qclAqrQRZrHXfS4-sH_wcrVc8Hmzhk/view?usp=sharing',
-  android: 'https://drive.google.com/file/d/1Vo3sc_2lHgcpXsJXxXNrehrjhGUghnnd/view?usp=sharing',
-  windowsVersion: '',
-  androidVersion: '1.5.3'
+  windows: 'https://github.com/DopzyGamer/dopzylauncher/releases/download/v1.0.0/DopzyLauncher-PC-1.0.0.exe',
+  android: 'https://github.com/DopzyGamer/dopzylauncher/releases/download/v1.0.0/DopzyLauncher-Mods-Celular-1.0.0.apk',
+  windowsVersion: '1.0.0',
+  androidVersion: '1.0.0'
 };
