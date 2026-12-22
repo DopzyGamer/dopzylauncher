@@ -32,5 +32,18 @@
   const androidVer = config.androidVersion?.trim();
   document.getElementById('pc-version').textContent = pcVer ? `Versão ${pcVer}` : 'Windows x64';
   document.getElementById('android-version').textContent = androidVer ? `Versão ${androidVer}` : 'Android • APK';
+  // Versão publicada agora no GitHub; se a consulta falhar, fica a do config.js.
+  if (config.releaseApi) {
+    fetch(config.releaseApi, { headers: { Accept: 'application/vnd.github+json' } })
+      .then(response => response.ok ? response.json() : null)
+      .then(release => {
+        const version = /^v(\d+(?:\.\d+){1,3})$/.exec(release?.tag_name ?? '')?.[1];
+        const names = (release?.assets ?? []).map(asset => asset.name);
+        if (!version) return;
+        if (names.includes('DopzyLauncher-PC.exe')) document.getElementById('pc-version').textContent = `Versão ${version}`;
+        if (names.includes('DopzyLauncher-Mods-Celular.apk')) document.getElementById('android-version').textContent = `Versão ${version}`;
+      })
+      .catch(() => {});
+  }
   document.getElementById('year').textContent = new Date().getFullYear();
 })();
