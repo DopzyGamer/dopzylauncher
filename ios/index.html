@@ -1,0 +1,105 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#080c18"><title>DopzyLauncher • iOS</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% 20%,#172547 0,transparent 58%),#080c18;color:#f6f8ff;font:16px/1.55 system-ui,sans-serif;min-height:100vh}header,main,footer{width:min(92%,880px);margin:auto}header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:12px}header{padding:28px 0 42px}b{letter-spacing:-.6px;font-size:19px}b span,a{color:#8bbcff}small,footer{color:#a7b6d3;font-size:13px}header small{border:1px solid #394968;border-radius:50px;padding:5px 13px}section{position:relative;overflow:hidden;background:#10182a;border:1px solid #27334c;border-radius:26px;padding:32px;margin-bottom:19px}.hero{background:linear-gradient(120deg,#152549,#102042 65%,#1f4184);padding:44px}svg{position:absolute;right:-10px;top:0;height:100%;width:43%}.copy{position:relative;width:58%}h1,h2,p{margin:0}h1{font-size:clamp(30px,5vw,48px);line-height:1.1;letter-spacing:-2px;margin:14px 0}h2{font-size:23px;letter-spacing:-.8px}p{color:#bac9e5;margin:8px 0 20px}.tag{font-size:12px;letter-spacing:2px;color:#a6ccff;font-weight:750}.tag:before{content:"";display:inline-block;background:#ffc874;border-radius:50%;width:8px;height:8px;margin-right:9px}button,.btn{font:inherit;font-weight:650;cursor:pointer;text-decoration:none;border:0;background:#92c4ff;color:#071634;border-radius:14px;display:inline-flex;align-items:center;justify-content:center;padding:14px 20px;gap:10px}button:disabled{background:#ffffff12;color:#afbdd6;cursor:default;border:1px solid #ffffff26}.btn:hover,button:enabled:hover{background:#c3dfff}details{border-top:1px solid #29344a;padding:16px 0}summary{cursor:pointer;font-weight:600}details p{margin-bottom:2px}input{font:inherit;color:white;background:#070e20;border:1px solid #3c5279;border-radius:10px;padding:12px;width:100%;margin:7px 0 14px}footer{padding:5px 0 28px}#msg{overflow-wrap:anywhere;color:#aad3ff}dl{display:grid;grid-template-columns:auto 1fr;gap:8px 16px}dd{margin:0;text-align:right;overflow-wrap:anywhere}dt{color:#a9b6d2}[hidden]{display:none!important}#results{margin-top:20px}.brand{display:flex;gap:10px;align-items:center}.logo{display:grid;place-items:center;background:#93c6ff;color:#112142;font:bold italic 24px system-ui;border-radius:11px;width:36px;height:36px}
+@media(max-width:690px){header{padding:20px 0 24px}section,.hero{padding:22px;border-radius:21px}.hero{padding-top:177px}svg{width:100%;height:185px;right:0}.copy{width:100%}.row{display:block}.btn,button{width:100%}h1{font-size:32px}p{font-size:15px}header small{font-size:11px}b{font-size:17px}}
+</style>
+<header><div class="brand"><i class="logo">D</i><b>Dopzy<span>Launcher</span></b></div><small>Versão de teste</small></header>
+<main><section class="hero">
+<svg viewBox="0 0 360 320" aria-hidden="true"><defs><radialGradient id="planet" cx=".25" cy=".12" r=".85"><stop stop-color="#aff5ff"/><stop offset=".45" stop-color="#548cff"/><stop offset=".82" stop-color="#3845b5"/><stop offset="1" stop-color="#151e62"/></radialGradient><linearGradient id="body"><stop stop-color="#b1d3ff"/><stop offset=".45" stop-color="white"/><stop offset="1" stop-color="#72a1ff"/></linearGradient></defs>
+<g fill="#daeeff"><path id="star" d="M50 61l3 10 10 3-10 3-3 10-3-10-10-3 10-3Z"/><use href="#star" x="235" y="78"/><use href="#star" x="33" y="180"/><circle cx="260" cy="267" r="3"/><circle cx="129" cy="36" r="2"/><circle cx="302" cy="63" r="3"/></g>
+<g transform="rotate(-20 178 169)"><ellipse cx="178" cy="169" rx="165" ry="43" fill="none" stroke="#799ffc" stroke-width="6"/><circle cx="178" cy="169" r="111" fill="url(#planet)"/><path d="M13 169a165 43 0 0 0 330 0" fill="none" stroke="#b6e0ff" stroke-width="7"/></g>
+<g transform="translate(183 143) rotate(38)"><path d="M-17 52Q-23 77 0 118Q22 76 17 52" fill="#ff905a"/><path d="M-9 53L0 96 10 53" fill="#ffed9f"/><path d="M-24 0Q-57 23-50 66L0 39 50 66Q57 23 24 0" fill="#142762"/><path d="M0-100Q-55-38-20 53H20Q55-38 0-100" fill="url(#body)"/><path d="M0-100Q-17-80-23-59H23Q17-80 0-100" fill="#ff755c"/><circle cy="-18" r="22" fill="#5172bb"/><circle cy="-18" r="17" fill="#10244e"/><path d="M-10-19Q-8-29 2-29" stroke="#91eaff" stroke-width="4" fill="none" stroke-linecap="round"/><rect x="-23" y="46" width="46" height="11" rx="5" fill="#172555"/></g></svg>
+<div class="copy"><div class="tag" id="state">AGUARDANDO IPA</div><h1>DopzyLauncher<br>para iOS</h1><p id="desc">A instalação será liberada quando houver uma versão assinada para o seu iPhone.</p><button disabled id="locked">Instalar no iPhone</button><a class="btn" hidden id="install">Instalar no iPhone</a> <a hidden id="download">Baixar IPA</a></div></section>
+<section><div class="row"><div><h2>Analisar um IPA</h2><p>Confira a versão e o tamanho direto no aparelho.<br>O arquivo fica no seu dispositivo.</p></div><button id="choose">Selecionar IPA</button></div><input hidden type="file" id="file"><div id="msg" role="status"></div>
+<div id="results" hidden><dl id="info"></dl><button id="save">Salvar relatório JSON</button><p>O relatório não inclui o jogo nem dados do seu iPhone. A leitura não valida a assinatura ou a ausência de modificações.</p>
+<details><summary>Preparar manifesto de instalação</summary><p>Use a URL HTTPS direta do IPA já assinado. O endereço ficará visível no manifesto. Evite links com chaves de acesso.</p><form id="ota"><label>URL do IPA<input id="url" required type="url" placeholder="https://exemplo.com/DopzyLauncher.ipa"></label><button>Salvar manifest.plist</button></form></details></div></section>
+<section><h2 style="margin-bottom:18px">Ajuda para o teste</h2><details><summary>Posso usar um IPA acima de 512 MB?</summary><p>Sim. O leitor busca os metadados dentro do pacote em partes. Selecione o IPA em Arquivos. Pacotes ZIP64 ou protegidos por senha não são suportados.</p></details>
+<details><summary>Por que a instalação está bloqueada?</summary><p>Selecionar o arquivo só gera o relatório. Para o teste Ad Hoc, o responsável precisa assinar o app com um certificado de distribuição e incluir o iPhone no perfil. A conta gratuita não oferece essa opção.</p><a href="https://developer.apple.com/br/help/account/provisioning-profiles/create-an-ad-hoc-provisioning-profile/">Ver requisitos da Apple ↗</a></details>
+<details><summary>Como instalar quando estiver disponível?</summary><p>Abra esta página no Safari do iPhone registrado, toque em Instalar no iPhone e confirme no iOS. Se houver erro, confira a assinatura, o perfil e a compatibilidade da versão.</p></details></section></main><footer>DopzyLauncher · iOS<a href="https://dopzygamer.github.io/dopzylauncher/">Site principal ↗</a></footer><script>
+const decode=(b,enc='utf-8')=>new TextDecoder(enc).decode(b)
+function check(ok){if(!ok)throw Error('IPA inválido ou formato incompatível. Confira o arquivo selecionado.')}
+function parseInfo(b){
+ if(decode(b.slice(0,8))!=='bplist00'){
+ const doc=new DOMParser().parseFromString(decode(b),'application/xml')
+ check(!doc.querySelector('parsererror'))
+ return Object.fromEntries([...doc.querySelectorAll('plist > dict > key')].map(k=>[k.textContent,k.nextElementSibling?.textContent]))
+ }
+ const n=b.length,read=(i,w)=>{check(w>0&&w<=8&&i>=0&&i+w<=n);let a=0;while(w--)a=a*256+b[i++];check(Number.isSafeInteger(a));return a}
+ const size=b[n-26],width=b[n-25],count=read(n-24,8),base=read(n-8,8)
+ function obj(id){
+ check(id<count);let p=read(base+size*id,size),type=b[p]>>4,len=b[p++]&15
+ if(len===15){check(b[p]>>4===1);let w=2**(b[p++]&15);len=read(p,w);p+=w}
+ return {p,type,len}
+ }
+ function str(id){const {p,len,type}=obj(id);if(![5,6,7].includes(type)||len>512)return '';return decode(b.slice(p,p+len*(type===6?2:1)),type===6?'utf-16be':'utf-8')}
+ const {p,type,len}=obj(read(n-16,8));check(type===13&&len<4096)
+ const result=Object.create(null)
+ for(let i=0;i<len;i++)result[str(read(p+i*width,width))]=str(read(p+(i+len)*width,width))
+ return result
+}
+async function inspect(f){
+ const chunk=async(i,n)=>{check(i>=0&&i+n<=f.size);return new Uint8Array(await f.slice(i,i+n).arrayBuffer())}
+ const tail=await chunk(Math.max(0,f.size-65557),Math.min(f.size,65557))
+ const view=b=>new DataView(b.buffer,b.byteOffset,b.byteLength)
+ const t=view(tail);let e=tail.length-22
+ while(e>=0&&(t.getUint32(e,true)!==0x06054b50||e+22+t.getUint16(e+20,true)!==tail.length))e--
+ check(e>=0);const length=t.getUint32(e+12,true);check(length<=32*1024*1024)
+ const d=await chunk(t.getUint32(e+16,true),length),v=view(d);let entry
+ for(let i=0;i<length;){
+ check(v.getUint32(i,true)===0x02014b50)
+ const l=v.getUint16(i+28,true),name=decode(d.slice(i+46,i+46+l))
+ if(/^Payload\/[^/]+\.app\/Info\.plist$/.test(name)){check(!entry);entry=i+1}
+ i+=46+l+v.getUint16(i+30,true)+v.getUint16(i+32,true)
+ }
+ check(entry);const i=entry-1,offset=v.getUint32(i+42,true),method=v.getUint16(i+10,true),sz=v.getUint32(i+20,true)
+ check(!(v.getUint16(i+8,true)&1)&&[0,8].includes(method)&&sz<4194304)
+ const h=view(await chunk(offset,30));check(h.getUint32(0,true)===0x04034b50)
+ let data=await chunk(offset+30+h.getUint16(26,true)+h.getUint16(28,true),sz)
+ if(method===8){
+ const stream=new Blob([data]).stream().pipeThrough(new DecompressionStream('deflate-raw')).getReader()
+ let used=0;data=new Uint8Array(4194304)
+ while(true){let {value,done}=await stream.read();if(done)break;if(used+value.length>data.length){await stream.cancel();check(false)}data.set(value,used);used+=value.length}
+ data=data.slice(0,used)
+ }
+ check(data.length===v.getUint32(i+24,true))
+ const a=parseInfo(data);check(/^[a-zA-Z0-9.-]{1,255}$/.test(a.CFBundleIdentifier||'')&&a.CFBundleVersion)
+ return {app:a.CFBundleDisplayName||a.CFBundleName||a.CFBundleIdentifier,bundle:a.CFBundleIdentifier,version:a.CFBundleShortVersionString||a.CFBundleVersion,build:a.CFBundleVersion,minimumOS:a.MinimumOSVersion||'—',bytes:f.size}
+}
+
+</script><script>
+const el=id=>document.getElementById(id)
+let meta
+function https(s){const u=new URL(s);check(u.protocol==='https:'&&!u.username&&!u.password);return u.href}
+function save(name,data,type){
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([data],{type}));a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),60000)
+}
+el('choose').onclick=()=>el('file').click()
+el('file').onchange=async event=>{
+ const f=event.target.files[0];if(!f)return
+ el('results').hidden=true;el('choose').disabled=true;el('msg').textContent='Lendo metadados…'
+ try{
+ meta=await inspect(f)
+ el('info').replaceChildren()
+ for(const [key,val] of Object.entries({'Aplicativo':meta.app,'Identificador':meta.bundle,'Versão':meta.version,'Build':meta.build,'iOS mínimo':meta.minimumOS,'Tamanho':(meta.bytes/1048576).toLocaleString('pt-BR',{maximumFractionDigits:1})+' MiB'})){
+ const dt=document.createElement('dt'),dd=document.createElement('dd');dt.textContent=key;dd.textContent=val;el('info').append(dt,dd)}
+ el('results').hidden=false;el('msg').textContent='Metadados lidos'
+ }catch{el('msg').textContent='Não foi possível ler o IPA. Confira o pacote e tente um Safari atualizado.'}
+ finally{event.target.value='';el('choose').disabled=false}
+}
+el('save').onclick=()=>save('Dopzy-IPA.json',JSON.stringify(meta,null,2),'application/json')
+function manifest(m,url){
+ const xml=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
+ return `<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict><key>items</key><array><dict><key>assets</key><array><dict><key>kind</key><string>software-package</string><key>url</key><string>${xml(https(url))}</string></dict></array><key>metadata</key><dict><key>bundle-identifier</key><string>${xml(m.bundle)}</string><key>bundle-version</key><string>${xml(m.build)}</string><key>kind</key><string>software</string><key>title</key><string>${xml(m.app)}</string></dict></dict></array></dict></plist>`
+}
+el('ota').onsubmit=e=>{e.preventDefault();try{save('manifest.plist',manifest(meta,el('url').value),'application/xml')}catch{alert('Use uma URL HTTPS sem usuário ou senha.')}}
+Promise.resolve({"enabled":false,"version":"","size":"","minimumOS":"","ipa":"","manifest":""}).then(r=>{
+ if(r.enabled!==true||!r.version)return
+ const ipa=https(r.ipa),plist=https(r.manifest)
+ el('install').href='itms-services://?action=download-manifest&url='+encodeURIComponent(plist)
+ el('download').href=ipa;el('desc').textContent='Versão '+r.version+' · '+r.size+' · iOS '+r.minimumOS+' ou superior'
+ el('state').textContent='TESTE AD HOC';el('locked').hidden=true;el('download').hidden=el('install').hidden=false
+}).catch(()=>{})
+
+</script></html>
